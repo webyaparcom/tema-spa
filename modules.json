@@ -1504,7 +1504,8 @@
         "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "color": "var(--mx-site-text, #111318)"
+        "color": "var(--mx-site-text, #111318)",
+        "logoimg": ""
       },
       "data": [],
       "veri": {
@@ -1758,7 +1759,7 @@
       "name": "Değer Görsel Panel — yapışkan görsel + numaralı değerler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "titlecolor": "var(--mx-site-text, #1b1b1b)",
         "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -1903,8 +1904,8 @@
       "name": "Zaman Film Şeridi — delikli şerit karelerinde dönemler",
       "desing": {
         "max": "1200px",
-        "bgcolor": "var(--mx-site-text, #111318)",
-        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-text, #111318)",
         "cardbg": "var(--mx-site-surface, #ffffff)",
         "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -2905,7 +2906,7 @@
       "local": "body",
       "desing": {
         "img": "guzellik-hizmet-cilt.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "cerceve-ofset",
         "name": {
           "tr": "Kayrak Spa",
@@ -3155,7 +3156,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "İki iş günü içinde dönüş yaparız. Bu demo sitede veri saklanmaz.",
+          "en": "We reply within two business days. No data is stored on this demo site.",
+          "ar": "نردّ خلال يومي عمل. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
+        },
         "btn1Url": "teklif-al",
         "btn2Url": "hizmetler",
         "number": "903420240103",
